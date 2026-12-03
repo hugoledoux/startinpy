@@ -460,9 +460,9 @@ impl DT {
                     }
                     None => {
                         match dtype.as_ref() {
-                            "f64" => item.set_item(key, std::f64::NAN)?,
-                            "i64" => item.set_item(key, std::i64::MAX)?,
-                            "u64" => item.set_item(key, std::u64::MAX)?,
+                            "f64" => item.set_item(key, f64::NAN)?,
+                            "i64" => item.set_item(key, i64::MAX)?,
+                            "u64" => item.set_item(key, u64::MAX)?,
                             "bool" => item.set_item(key, false)?,
                             "String" => item.set_item(key, "".to_string())?,
                             &_ => continue,
