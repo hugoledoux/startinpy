@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           manylinux: 2014
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.10
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           manylinux: 2014
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.11
@@ -33,7 +33,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           manylinux: 2014
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.12
@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           manylinux: 2014
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.13
@@ -55,7 +55,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           manylinux: 2014
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.14
@@ -66,7 +66,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.10
 
@@ -76,7 +76,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.11
 
@@ -86,7 +86,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.12
 
@@ -96,7 +96,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.13
 
@@ -106,7 +106,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.14
 
@@ -116,7 +116,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.10
 
@@ -126,7 +126,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.11
 
@@ -136,7 +136,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.12
 
@@ -146,7 +146,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.13
 
@@ -156,6 +156,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: 1.6.0
+          maturin-version: 1.16.0
           command: publish
           args: --no-sdist -u __token__ -p ${{ secrets.PASSWORD_PYPI }} -i python3.14
