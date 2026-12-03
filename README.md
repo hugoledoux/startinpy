@@ -71,7 +71,7 @@ To run the automated test suite:
      ```
   3. run the tests:
      ```bash
-     python -m pytest tests/ -v
+     uv run pytest tests/ -v
      ```
 
 Examples
