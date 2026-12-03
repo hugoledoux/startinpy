@@ -7,6 +7,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
+## [0.12.4] - 2026-12-03
+### Changed
+- fix bug where some functions silently crashed and "seg-faulted" with Python 3.14
+- updated to newer maturin
+
 ## [0.12.3] - 2026-07-21
 ### Changed
 - upgrade pyo3 to 0.29 and numpy (Rust crate) to 0.29 (Python 3.13+ support)
@@ -117,6 +123,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - new name "startinpy" to avoid clashes with the rust lib "startin" on which this project is based on. Since I use a Rust builder (maturin), there were clashes and probably a better idea to call it "startinpy" anyway.
 
 
+[0.12.4]: https://github.com/hugoledoux/startinpy/compare/0.12.3...0.12.4
 [0.12.3]: https://github.com/hugoledoux/startinpy/compare/0.12.2...0.12.3
 [0.12.2]: https://github.com/hugoledoux/startinpy/compare/0.12.1...0.12.2
 [0.12.1]: https://github.com/hugoledoux/startinpy/compare/0.12.0...0.12.1
